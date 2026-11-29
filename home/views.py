@@ -7,6 +7,8 @@ def home (request): #cria uma view recebendo uma request como parâmetro
         'text' : 'Olá home context',
         'title': 'Home'
     }
+    valorText = context.get('text')
+    variavelTeste = "Essa é uma variável teste"
     return render(request,
                   "home/index.html",
-                  context=context) #retorna a resposta para a requisição
+                  context={'context': valorText, 'variavelTeste':variavelTeste}) #retorna a resposta para a requisição

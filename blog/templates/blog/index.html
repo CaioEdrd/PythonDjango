@@ -2,3 +2,8 @@
 {% block texto %}
 <h1>{{text}}</h1>
 {% endblock texto %}
+
+{% block posts %}
+    {% include "global/partials/postblock.html" %}
+    {% include "global/partials/postblock.html" %}
+{% endblock posts %}

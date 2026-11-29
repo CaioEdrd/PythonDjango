@@ -5,5 +5,10 @@
         {% block texto %}
         {% comment %} conteudo específico de cada template {% endcomment %}
         {% endblock texto %}
+
+        <main class="content">
+                {% block posts %}{% endblock posts %}
+                {% block home %}{% endblock home %}
+        </main>
 </body>
 </html>

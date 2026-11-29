@@ -1,11 +1,12 @@
 from django.shortcuts import render
-
+from blog.data import posts
 # Create your views here.
 
 def blog (request): #cria uma view recebendo uma request como parâmetro
     print("pode ter qualquer coisa aqui")
     context = {
-        'text' : 'Olá blog context'
+        'text' : 'Olá blog context',
+        'posts':posts
     }
     return render(request,
                   "blog/index.html",

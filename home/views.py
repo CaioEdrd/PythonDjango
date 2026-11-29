@@ -4,4 +4,4 @@ from django.http import HttpResponse
 
 def home (request): #cria uma view recebendo uma request como parâmetro
     print("pode ter qualquer coisa aqui")
-    return HttpResponse("Home do APP") #retorna a resposta para a requisição
+    return HttpResponse("Home do APP 1") #retorna a resposta para a requisição

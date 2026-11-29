@@ -1,6 +1,8 @@
 from django.urls import path
-from . import views
+from blog import views
 
+# blog/
 urlpatterns = [
-    path('teste/', views.my_view_teste)
+    path('', views.blog),
+    path('exemplo/', views.exemplo)
 ]

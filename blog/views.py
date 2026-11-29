@@ -4,10 +4,18 @@ from django.shortcuts import render
 
 def blog (request): #cria uma view recebendo uma request como parâmetro
     print("pode ter qualquer coisa aqui")
+    context = {
+        'text' : 'Olá blog context'
+    }
     return render(request,
-                  "blog/index.html") #retorna a resposta para a requisição
+                  "blog/index.html",
+                  context) #retorna a resposta para a requisição
 
 def exemplo (request): #cria uma view recebendo uma request como parâmetro
-    print("pode ter qualquer coisa aqui")
+    print("Exemplo")
+    context = {
+        'text' : 'pode ter qualquer coisa aqui'
+    }
     return render(request,
-                  "blog/exemplo.html") #retorna a resposta para a requisição
+                  "blog/exemplo.html",
+                  context) #retorna a resposta para a requisição

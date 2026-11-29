@@ -16,20 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from django.http import HttpResponse
+from home import views as home_views
+from blog import views as blog_views
 
 #MVT -> Model (BD) View (Controller) Template
 
-def home (request): #cria uma view recebendo uma request como parâmetro
-    print("pode ter qualquer coisa aqui")
-    return HttpResponse("Home") #retorna a resposta para a requisição
-
-def my_view_teste (request): #cria uma view recebendo uma request como parâmetro
-    print("pode ter qualquer coisa aqui")
-    return HttpResponse("teste") #retorna a resposta para a requisição
-
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', home),
-    path('teste/', my_view_teste)
+    path('', home_views.home),
+    path('teste/', blog_views.my_view_teste)
 ]

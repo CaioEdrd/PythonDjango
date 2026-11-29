@@ -1,0 +1,8 @@
+{% include "global/partials/head.html" %} <!--Inclui código parcial, nesse caso o head do html-->
+<body>
+        <h1>Base</h1>         {% comment %} conteudo que se repetirá em todos os templates que extender base {% endcomment %}
+        {% block texto %}
+        {% comment %} conteudo específico de cada template {% endcomment %}
+        {% endblock texto %}
+</body>
+</html>

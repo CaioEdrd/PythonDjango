@@ -6,7 +6,8 @@ def blog (request): #cria uma view recebendo uma request como parâmetro
     print("pode ter qualquer coisa aqui")
     context = {
         'text' : 'Olá blog context',
-        'posts':posts
+        'posts':posts,
+        'title':'Blog'
     }
     return render(request,
                   "blog/index.html",

@@ -1,7 +1,14 @@
 {% extends "global/base.html" %}
-{% block texto %}
-<h1>{{text}}</h1>
-{% endblock texto %}
+{% if text %}
+    {% block texto %}
+    <h1>{{text}}</h1>
+    {% endblock texto %}
+
+    {% else %}
+        {% block texto %}
+        <h1>Não há texto</h1>
+        {% endblock texto %}
+{% endif %}
 
 {% block posts %}
     {% for post in posts %}

@@ -1,4 +1,5 @@
 from django.shortcuts import render
+from django.http import HttpRequest, Http404
 from blog.data import posts
 # Create your views here.
 
@@ -28,6 +29,8 @@ def post (request, id):
         if post['id'] == id:
             found_post = post
             break
+    if found_post is None:
+        raise Http404("Post Não Existe")
     context = {
         'post':found_post,
         'title':found_post['title']

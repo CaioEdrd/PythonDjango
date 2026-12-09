@@ -1,6 +1,6 @@
 <article class="post">
     <header>
-        <h2 class="post__title">{{post.title}}</h2>
+        <a class="post__title" href="{% url "blog:post" post.id %}">{{post.title}}</a>
     </header>
     <div class="post__body">
         {{post.body}}

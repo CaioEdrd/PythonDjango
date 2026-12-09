@@ -1,0 +1,23 @@
+{% extends "global/base.html" %}
+{% if text %}
+    {% block texto %}
+    <h1>{{text}}</h1>
+    {% endblock texto %}
+
+    {% else %}
+        {% block texto2 %}
+        <h1>Não há texto</h1>
+        {% endblock texto2 %}
+{% endif %}
+
+{% block posts %}
+    <article class="post">
+        <header>
+            <a class="post__title" href="{% url "blog:post" post.id %}">{{post.title}}</a>
+        </header>
+        <div class="post__body">
+            {{post.body}}
+        </div>
+    </article>
+
+{% endblock posts %}

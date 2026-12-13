@@ -1,6 +1,10 @@
 #virtual
 venv/
 
+#static_files
+static_files/
+
+
 #extras
 explicacoes.txt
 
